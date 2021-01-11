@@ -10,8 +10,8 @@
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
 
-Indexed on: id, username, session_token
-Users have many: tracks, playlists, likes, comments, follows
+* Indexed on: id, username, session_token
+* Users have many: tracks, playlists, likes, comments, follows
 
 # Tracks
 | column name | data type  | details               |
@@ -25,10 +25,10 @@ Users have many: tracks, playlists, likes, comments, follows
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
 
-Indexed on: Track ID, title, owner_id, run_time, playlist_id
-Tracks have many: likes, comments
-Belongs_to: user
-Belongs_to: playlist
+* Indexed on: Track ID, title, owner_id, run_time, playlist_id
+*Tracks have many: likes, comments
+* Belongs_to: user
+* Belongs_to: playlist
 
 # Comments
 | column name  | data type  | details               |
@@ -40,9 +40,9 @@ Belongs_to: playlist
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
 
-Index on: Comment ID, commenter_id, track_id
-Belongs_to: user 
-Belongs_to: track
+* Index on: Comment ID, commenter_id, track_id
+* Belongs_to: user 
+* Belongs_to: track
 
 # Likes
 | column name | data type  | details               |
@@ -53,9 +53,9 @@ Belongs_to: track
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
 
-Indexed on: Like ID, liker_id, track_id
-Belongs_to: user 
-Belongs_to: track
+* Indexed on: Like ID, liker_id, track_id
+* Belongs_to: user 
+* Belongs_to: track
 
 #Playlist
 | column name      | data type  | details               |
@@ -68,9 +68,9 @@ Belongs_to: track
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
 
-Indexed on: Playlist ID, owner_id, title_playlist
-Belongs_to: user 
-Has_many: tracks
+* Indexed on: Playlist ID, owner_id, title_playlist
+* Belongs_to: user 
+* Has_many: tracks
 
 #Follows
 | column name      | data type  | details               |
@@ -81,5 +81,5 @@ Has_many: tracks
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
 
-Indexed on: Follow ID, followee ID, follower ID
-Belongs_to: user
+* Indexed on: Follow ID, followee ID, follower ID
+* Belongs_to: user
