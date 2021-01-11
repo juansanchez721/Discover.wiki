@@ -15,11 +15,25 @@
  - audio player will be shown to user at the button of the page, with media playing.
  - audio player functionality (play, pause, next track, previous track).
  - songs will be queued as once a track finishes, the next one shall play.
+ - song currently playing will have its info displayed to the user, along with time progression.
+ - audio player will remain at the bottom of the user's screen as they navigate throughout the site.
+
 5. Comments
+ - Logged in users will be able to comment on individual tracks.
+ - only the owner of a song, and the comment's owner can delete the comment.
+
 6. User pages
+ - Logged in users will have a show page where they may find their uploaded music.
+ - Users can then upload new media from here.
+ - Shows number of media that was uploaded.
+ - Contains profile picture and 'Banner' on top of page. 
 Bonus: 
  - Wave Forms
+ - each track will have an image of their "frequency" as time progresses.
  - Playlists
+ - if multiple files are uploaded at once, the user will have the option to label it as an album.
  - Likes
+ - logged in users will be able to like songs, which will be shown in their profile page.
+- accumulation of likes will be shown on each individual track.
 
 7. Production README (1/29/2020)
