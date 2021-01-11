@@ -26,7 +26,7 @@
 | updated_at       | datetime   | not null              |
 
 * Indexed on: Track ID, title, owner_id, run_time, playlist_id
-*Tracks have many: likes, comments
+* Tracks have many: likes, comments
 * Belongs_to: user
 * Belongs_to: playlist
 
