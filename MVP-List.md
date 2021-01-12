@@ -7,8 +7,8 @@
 - Demo profile will be implemented for demoing the website with regular functionality.
 
 # 3. Song CRUD (2 Days)
-- user will be able to upload an album (or song) to be available for accessing.
-- user will be able to delete an album (or single song) from their profile (show page).
+- user will be able to upload a song for accessing.
+- user will be able to delete a song from their profile (show page).
 - songs on site can be viewed (or listened to) by anyone (user signed in or signed out).
 
 
@@ -30,11 +30,11 @@
  - Contains profile picture and 'Banner' on top of page. 
 
 # Bonus: 
- - Wave Forms
+ ### Wave Forms
  - each track will have an image of their "frequency" as time progresses.
- - Playlists
+ ### Playlists
  - if multiple files are uploaded at once, the user will have the option to label it as an album.
- - Likes
+ ### Likes
  - logged in users will be able to like songs, which will be shown in their profile page.
 - accumulation of likes will be shown on each individual track.
 
