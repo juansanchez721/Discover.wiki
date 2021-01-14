@@ -23,11 +23,11 @@ Layout Organization:
     + ProfileComponent
          + Header (with user data, name, pic, banner)
          + TrackIndex
-                + TrackItem
+             + TrackItem
          + Followers
-                + FollowerItem
+             + FollowerItem
          + Followers
-                + FollowerItem
+             + FollowerItem
 //If only showing a number of likes/follows/followers, should it be implemented inside the profile comp, or have its own route
 + `/user/userId/likes`
     + LikesComponent
