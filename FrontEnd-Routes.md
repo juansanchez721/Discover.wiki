@@ -16,10 +16,10 @@ Layout Organization:
     + SessionForm
 + `/signup`
     + NewUserForm
-+ `/search
++ `/search`
     + TrackIndex (filtered by user input)
           +TrackItem
-+ `/user/userid`
++ `/user/userId`
     + ProfileComponent
          + Header (with user data, name, pic, banner)
          + TrackIndex
@@ -28,5 +28,12 @@ Layout Organization:
                 + FollowerItem
          + Followers
                 + FollowerItem
+//If only showing a number of likes/follows/followers, should it be implemented inside the profile comp, or have its own route
++ `/user/userId/likes`
+    + LikesComponent
 + `/song/new`
-    + NewSongForm
+    + SongForm
++ `/song/songId`
+    + FullScreenComp (for single song component?)
++ `/song/songId/edit`
+    + SongForm
