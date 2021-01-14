@@ -16,7 +16,7 @@ Layout Organization:
     + SessionForm
 + `/signup`
     + NewUserForm
-+ `/search`
++ `/search/track`
     + TrackIndex (filtered by user input)
           +TrackItem
 + `/user/userId`
@@ -34,6 +34,9 @@ Layout Organization:
 + `/song/new`
     + SongForm
 + `/song/songId`
-    + FullScreenComp (for single song component?)
+    + TrackCommentIndex
+         + TrackCommentItem
 + `/song/songId/edit`
     + SongForm
+
+
