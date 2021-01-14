@@ -16,7 +16,17 @@ Layout Organization:
     + SessionForm
 + `/signup`
     + NewUserForm
++ `/search
+    + TrackIndex (filtered by user input)
+          +TrackItem
 + `/user/userid`
     + ProfileComponent
+         + Header (with user data, name, pic, banner)
          + TrackIndex
                 + TrackItem
+         + Followers
+                + FollowerItem
+         + Followers
+                + FollowerItem
++ `/song/new`
+    + NewSongForm
