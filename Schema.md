@@ -2,13 +2,14 @@
 | column name     | data type    | details               |
 |-----------------|--------------|-----------------------|
 | id              | integer      | not null, primary key |
-| username        | string       | notnull, unique       |
+| email | string       | not null, unique       |
+| username        | string       | not null, unique       |
 | password_digest | string       | not null, unique      |
 | session_token   | string       | not null, unique      |
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
 
-* Indexed on: username, session_token
+* Indexed on: email, username, session_token
 * Users have many: tracks, playlists, likes, comments, follows
 *profile pic and banner will be stored on AWS - active Storage 
 # Tracks
