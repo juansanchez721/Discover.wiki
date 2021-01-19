@@ -8,6 +8,8 @@
 + `GET /api/users` - returns user info of displayed tracks 
 + `GET /api/users/:id` - user show page with tracks, follows
 + `POST /api/users` - signing up a new user
++ `PATCH /api/users/:id` - editing a user's profile
+
 
 ## `session`
 + `POST /api/session` - signing in a user, new session
