@@ -10,7 +10,7 @@
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
 
-* Indexed on: id, username, session_token
+* Indexed on: username, session_token
 * Users have many: tracks, playlists, likes, comments, follows
 
 # Tracks
@@ -25,7 +25,7 @@
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
 
-* Indexed on: Track ID, title, owner_id, run_time, playlist_id
+* Indexed on: title, owner_id, run_time, playlist_id
 * Tracks have many: likes, comments
 * Belongs_to: user
 * Belongs_to: playlist
@@ -40,7 +40,7 @@
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
 
-* Index on: Comment ID, commenter_id, track_id
+* Index on: commenter_id, track_id
 * Belongs_to: user 
 * Belongs_to: track
 
@@ -53,7 +53,7 @@
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
 
-* Indexed on: Like ID, liker_id, track_id
+* Indexed on: liker_id, track_id
 * Belongs_to: user 
 * Belongs_to: track
 
@@ -68,7 +68,7 @@
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
 
-* Indexed on: Playlist ID, owner_id, title_playlist
+* Indexed on: owner_id, title_playlist
 * Belongs_to: user 
 * Has_many: tracks
 
@@ -81,5 +81,5 @@
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
 
-* Indexed on: Follow ID, followee ID, follower ID
+* Indexed on: followee ID, follower ID
 * Belongs_to: user
