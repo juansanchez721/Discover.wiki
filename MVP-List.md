@@ -8,7 +8,8 @@
 
 # 3. Song CRUD (2 Days)
 - user will be able to upload a song for accessing.
-- user will be able to delete a song from their profile (show page).
+- user will be able to delete a song.
+- user will be able to edit song information: description, title, media, genre.
 - songs on site can be viewed (or listened to) by anyone (user signed in or signed out).
 
 
@@ -26,6 +27,7 @@
 # 6. User pages (1.5 days)
  - Logged in users will have a show page where they may find their uploaded music.
  - Users can then upload new media from here.
+ - User can edit their profile information from their show page. a modal will appear.  
  - Shows number of media that was uploaded.
  - Contains profile picture and 'Banner' on top of page. 
 
