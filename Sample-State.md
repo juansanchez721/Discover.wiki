@@ -5,29 +5,25 @@ entities {
         1: {
             id: 1,
             username: "user1",
-            profilePicUrl: "URLtoProfilePic",
-            profileBanner: "URLtoBannerPic",
+            email: 'user1@gmail.com',
             numSongs: 0
         },
         2: {
             id: 2,
             username: "user2",
-            profilePicUrl: "URLtoProfilePic",
-            profileBanner: "URLtoBannerPic",
+            email: 'user2@gmail.com',
             numSongs: 0
         }
         3: {
             id: 3,
             username: "user3",
-            profilePicUrl: "URLtoProfilePic",
-            profileBanner: "URLtoBannerPic",
+            email: 'user3@gmail.com',
             numSongs: 1
         }
         4: {
             id: 4,
             username: "user4",
-            profilePicUrl: "URLtoProfilePic",
-            profileBanner: "URLtoBannerPic",
+            email: 'user4@gmail.com',
             numSongs: 2
         }
     }
@@ -38,12 +34,14 @@ entities {
             title: "user4Song",
             ownerId: "user4",
             runTime: 180 (seconds),
+            playlist_id: null,
             //No playlist info added yet
         }
         2{
             id: 2,
             title: "user4'sSecondSong",
             ownerId: "user4",
+            playlist_id: null,
             runTime: 240 (seconds),
             //No playlist info added yet
         }
@@ -74,6 +72,7 @@ entities {
             id: 3,
             commenterId: User3(3)
             trackId: user4Song(1)
+            playlist_id: null,
             commentText: "#ishlit"
         }
     }
