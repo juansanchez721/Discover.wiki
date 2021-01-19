@@ -5,25 +5,25 @@
 | username        | string       | notnull, unique       |
 | password_digest | string       | not null, unique      |
 | session_token   | string       | not null, unique      |
-| profile_pic     | string (url) | not null              |
-| profile_banner  | string (url) | not null              |
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
 
 * Indexed on: username, session_token
 * Users have many: tracks, playlists, likes, comments, follows
-
+*profile pic and banner will be stored on AWS - active Storage 
 # Tracks
 | column name | data type  | details               |
 |-------------|------------|-----------------------|
 | id          | integer    | not null, primary key, unique |
 | title       | string     | not null              |
 | owner_id    | integer    | not null, foreign_key              |
-| run_time    | integer    | not null              |
-| a_part_of_playlist| boolean   | not null              |
-| playlist_id      | integer | not null, foreign_key              |
+| description | string |              |
+| genre | string |           |
+| playlist_id      | integer | foreign Key             |
 | created_at       | datetime   | not null              |
 | updated_at       | datetime   | not null              |
+
+//playlist_id can be null to specify if it is in a playlist
 
 * Indexed on: title, owner_id, run_time, playlist_id
 * Tracks have many: likes, comments
